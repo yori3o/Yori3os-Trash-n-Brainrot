@@ -1,0 +1,33 @@
+{
+  "music_disc.comin_out": {
+    "sounds": [
+      { "name": "yo_trash:comin_out",
+                "stream": true }
+    ]
+  },
+  "music_disc.swf_remix": {
+    "sounds": [
+      { "name": "yo_trash:swf_remix",
+                "stream": true }
+    ]
+  },
+  "music_disc.boss_battle": {
+    "sounds": [
+      { "name": "yo_trash:boss_battle",
+                "stream": true }
+    ]
+  },
+  "music_disc.boss_battle_2": {
+    "sounds": [
+      { "name": "yo_trash:boss_battle_2",
+                "stream": true }
+    ]
+  },
+  "music_after_boss_battle": {
+    "sounds": [
+      { "name": "minecraft:music/game/eld_unknown",
+        "stream": true,
+        "volume": 0.7}
+    ]
+  }
+}

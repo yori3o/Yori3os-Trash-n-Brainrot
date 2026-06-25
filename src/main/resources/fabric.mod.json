@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "yo_trash",
+	"version": "${version}",
+	"name": "Yori3o's Trash 'n Brainrot",
+	"description": "Stinking trash cans, 5G towers, a new boss - everything you needed",
+	"authors": [
+		"Yori3o",
+		"sthreexmxster"
+	],
+	"contact": {
+	},
+	"license": "MIT Licence",
+	"icon": "logo.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.yori3o.yo_trash.common.YoTrash"
+		],
+        "modmenu": [
+            "com.yori3o.yo_trash.fabric.ModMenuIntegration"
+        ]
+	},
+	"mixins": [
+		"yo_trash.mixins.json"
+	],
+	"depends": {
+		"fabricloader": "*",
+		"minecraft": ">=26.1",
+		"fabric-api": "*"
+	},
+    "suggests": {
+        "modmenu": "*",
+        "yet_another_config_lib_v3": "*"
+    }
+}

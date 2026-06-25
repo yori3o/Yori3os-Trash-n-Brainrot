@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "minecraft:iron_ingot",
+    "B": "minecraft:poisonous_potato",
+    "C": "minecraft:redstone"
+  },
+  "pattern": [
+    "BCB",
+    " A ",
+    " A "
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_trash:five_tower"
+  }
+}

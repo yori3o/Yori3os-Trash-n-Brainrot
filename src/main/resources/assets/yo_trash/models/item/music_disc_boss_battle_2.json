@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "yo_trash:item/music_disc_boss_battle_2"
+  }
+}

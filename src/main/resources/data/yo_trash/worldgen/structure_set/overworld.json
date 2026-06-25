@@ -1,0 +1,22 @@
+{
+    "structures": [
+        {
+            "weight": 2,
+            "structure": "yo_trash:five_tower"
+        },
+	{
+            "weight": 2,
+            "structure": "yo_trash:svalka"
+        },
+	{
+            "weight": 1,
+            "structure": "yo_trash:boss_dungeon"
+        }
+    ],
+    "placement": {
+        "salt": 567332336,
+        "separation": 16,
+        "spacing": 64,
+        "type": "minecraft:random_spread"
+    }
+}
