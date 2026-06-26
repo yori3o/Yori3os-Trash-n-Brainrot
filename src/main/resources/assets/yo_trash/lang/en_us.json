@@ -1,0 +1,67 @@
+{
+    "item.yo_trash.gas_mask": "Gas Mask",
+    "item.yo_trash.gas_mask.desc": "§7Protects from 99% of the garbage stench",
+    "item.yo_trash.mask": "Medical Mask",
+    "item.yo_trash.mask.desc": "§7Protects from 50% of the garbage stench",
+    "item.yo_trash.tinfoil_hat": "Tinfoil Hat",
+    "item.yo_trash.tinfoil_hat.desc": "§7Protects from 5G radiation",
+    "item.yo_trash.super_gas_mask": "Super Gas Mask",
+    "item.yo_trash.super_gas_mask.desc": "§7Protects from 100% oh the garbage stench and 5G radiation.",
+    "item.yo_trash.basketball_stick": "Basketball Stick",
+    "item.yo_trash.basketball_stick.desc": "When hit, causes hallucinations in other players.",
+    "item.yo_trash.eye_of_stink": "Eye of Stink",
+    "item.yo_trash.music_disc_comin_out": "Music Disc",
+    "item.yo_trash.music_disc_swf_remix": "Music Disc",
+    "item.yo_trash.music_disc_boss_battle": "Music Disc",
+    "item.yo_trash.music_disc_boss_battle_2": "Music Disc",
+    "item.yo_trash.stinking_trash_can": "Stinking Trash Can",
+    "item.yo_trash.very_stinking_trash_can": "Very Stinking Trash Can",
+    "item.yo_trash.five_tower": "5G Tower",
+    "item.yo_trash.altar": "Altar",
+    "item.yo_trash.shmurdak": "Shmurdak",
+    "item.yo_trash.shmurdak.desc": "Place on the Altar to summon the boss.",
+    "item.yo_trash.dungeon_block": "Dungeon Block",
+
+    "block.yo_trash.five_tower": "5G Tower",
+    "block.yo_trash.stinking_trash_can": "Stinking Trash Can",
+    "block.yo_trash.very_stinking_trash_can": "Very Stinking Trash Can",
+    "block.yo_trash.shmurdak": "Shmurdyak",
+    "block.yo_trash.dungeon_block": "Dungeon Block", 
+
+    "entity.yo_trash.boss": "The Devourer of Galaxies", 
+    "entity.yo_trash.boss_projectile": " ", 
+
+    "itemGroup.yo_trash": "Yori3o's Trash 'n Brainrot", 
+    "jukebox_song.yo_trash.comin_out": "Yori3o - Comin' Out", 
+    "jukebox_song.yo_trash.swf_remix": "Kevin MacLeod - Scheming Weasel (Yori3o remix)", 
+    "jukebox_song.yo_trash.boss_battle": "Yori3o - Burger King Govno", 
+    "jukebox_song.yo_trash.boss_battle_2": "Yori3o - Burger King Govno (Rock Edition)",
+    "death.attack.yo_trash_spell": "%1$s was killed by The Devourer of Galaxies's fart",
+    "death.attack.yo_trash_spell.player": "%1$s was killed by the fart of player %2$s",
+
+    "message.yo_trash.small_iq": "Your IQ is decreasing due to 5G radiation. IQ: %s",
+    "message.yo_trash.cant_open_screen": "You cannot interact because you are degraded.",
+    "message.yo_trash.cant_eat": "You cannot eat because you are degraded: you are down.",
+    "message.yo_trash.cant_summon_boss": "The boss is already summoned in the world; you cannot summon two at once.",
+    "message.yo_trash.cant_break": "This block is guarded by the forces of the Eater Galactic. Kill him first.",
+
+    "message.yo_trash.chat.more_particles_recommended": "Setting particles to Minimum in the graphics settings is not recommended, as the boss's attacks are displayed with particles.",
+    "message.yo_trash.no_break_and_place_when_boss_battle": "You cannot break or place blocks while the boss is alive.",
+
+    "iq_level.yo_trash.fool": "IQ: fool",
+    "iq_level.yo_trash.moron": "IQ: stupid",
+    "iq_level.yo_trash.dumbfuck": "IQ: moron",
+
+    "yacl3.config.yo_trash:client_config.category.client": "Client",
+    "yacl3.config.yo_trash:client_config.category.client.group.gui": "Interface",
+    "yacl3.config.yo_trash:client_config.showPicturesOnScreen": "Flies, toads, and fish on screen",
+    "yacl3.config.yo_trash:client_config.iqBarX": "IQ bar X position",
+    "yacl3.config.yo_trash:client_config.iqBarY": "IQ bar Y position",
+    "yacl3.config.yo_trash:client_config.iqBarScale": "IQ bar size",
+
+    "key.yo_trash.remove": "Swipe crap off the screen",
+    "category.yo_trash": "Yori3o's Trash 'n Brainrot",
+    "key.category.yo_trash.yo_trash": "Yori3o's Trash 'n Brainrot",
+
+    "modmenu.descriptionTranslation.yo_trash": "Stinking trash cans, 5G towers, a new boss — everything you've always wanted."
+}
