@@ -9,31 +9,36 @@
   "item.yo_trash.super_gas_mask.desc": "§7Защищает от вони с помойки и 5G излучения на 100%",
   "item.yo_trash.basketball_stick": "Баскетбольная клюшка",
   "item.yo_trash.basketball_stick.desc": "При ударе вызывает галлюцинации у других игроков.",
-  "item.yo_trash.five_tower": "5G вышка",
-  "block.yo_trash.five_tower": "5G вышка",
-  "item.yo_trash.stinking_trash_can": "Вонючая мусорка",
-  "block.yo_trash.stinking_trash_can": "Вонючая мусорка",
-  "item.yo_trash.very_stinking_trash_can": "Очень вонючая мусорка",
-  "block.yo_trash.very_stinking_trash_can": "Очень вонючая мусорка",
-  "itemGroup.yo_trash": "Yori3o's Trash 'n Brainrot",
-  "entity.yo_trash.boss": "Пожиратель Галактик",
-  "entity.yo_trash.boss_projectile": " ",
-  "item.yo_trash.altar": "Алтарь",
-  "item.yo_trash.shmurdak": "Шмурдяк",
-  "item.yo_trash.shmurdak.desc": "Возложите на Алтарь, чтобы призвать босса.",
-  "block.yo_trash.shmurdak": "Шмурдяк",
-  "item.yo_trash.dungeon_block": "Блок данжа",
-  "block.yo_trash.dungeon_block": "Блок данжа",
   "item.yo_trash.eye_of_stink": "Око вони",
-
   "item.yo_trash.music_disc_comin_out": "Пластинка",
   "item.yo_trash.music_disc_swf_remix": "Пластинка",
   "item.yo_trash.music_disc_boss_battle": "Пластинка",
   "item.yo_trash.music_disc_boss_battle_2": "Пластинка",
+  "item.yo_trash.stinking_trash_can": "Вонючая мусорка",
+  "item.yo_trash.very_stinking_trash_can": "Очень вонючая мусорка",
+  "item.yo_trash.five_tower": "5G вышка",
+  "item.yo_trash.altar": "Алтарь",
+  "item.yo_trash.shmurdak": "Шмурдяк",
+  "item.yo_trash.shmurdak.desc": "Возложите на Алтарь, чтобы призвать босса.",
+  "item.yo_trash.dungeon_block": "Блок данжа",
+
+  "block.yo_trash.five_tower": "5G вышка",
+  "block.yo_trash.stinking_trash_can": "Вонючая мусорка",
+  "block.yo_trash.very_stinking_trash_can": "Очень вонючая мусорка",
+  "block.yo_trash.shmurdak": "Шмурдяк",
+  "block.yo_trash.dungeon_block": "Блок данжа",
+
+  "entity.yo_trash.boss": "Пожиратель Галактик",
+  "entity.yo_trash.boss_projectile": " ",
+
+  "itemGroup.yo_trash": "Yori3o's Trash 'n Brainrot",
   "jukebox_song.yo_trash.comin_out": "Yori3o - Comin' Out",
   "jukebox_song.yo_trash.swf_remix": "Kevin MacLeod - Scheming Weasel (Yori3o remix)",
   "jukebox_song.yo_trash.boss_battle": "Yori3o - Burger King Govno",
   "jukebox_song.yo_trash.boss_battle_2": "Yori3o - Burger King Govno (Rock Edition)",
+  "death.attack.yo_trash_spell": "%1$s был убит пердежом Пожирателя Галактик",
+  "death.attack.yo_trash_spell.player": "%1$s был убит пердежом игрока %2$s",
+
   
   "message.yo_trash.small_iq": "Ваш IQ снижается из-за 5G излучения. IQ: %s",
   "message.yo_trash.cant_open_screen": "Вы не можете взаимодействовать, так как деградировали.",
@@ -42,7 +47,6 @@
   "message.yo_trash.cant_break": "Этот блок охраняется силами Пожирателя Галактик. Сначала убейте его.",  
   "message.yo_trash.chat.more_particles_recommended": "Не рекомендуется устанавливать частицы на Минимум в настройках графики, так как атаки босса отображаются частицами.",
   "message.yo_trash.no_break_and_place_when_boss_battle": "Вы не можете ломать и ставить блоки, пока жив босс.",
-
 
   "iq_level.yo_trash.fool": "IQ: олух",
   "iq_level.yo_trash.moron": "IQ: даун",
@@ -54,10 +58,7 @@
   "yacl3.config.yo_trash:client_config.iqBarX": "Положение IQ бара по X",
   "yacl3.config.yo_trash:client_config.iqBarY": "Положение IQ бара по Y",
   "yacl3.config.yo_trash:client_config.iqBarScale": "Размер IQ бара",
-
-  "death.attack.yo_trash_spell": "%1$s был убит пердежом Пожирателя Галактик",
-  "death.attack.yo_trash_spell.player": "%1$s был убит пердежом игрока %2$s",
-
+  
 
   "key.yo_trash.remove": "Смахнуть хуйню с экрана",
   "category.yo_trash": "Yori3o's Trash 'n Brainrot",

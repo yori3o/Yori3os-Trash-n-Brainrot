@@ -9,6 +9,9 @@
 		"sthreexmxster"
 	],
 	"contact": {
+        "homepage": "https://modrinth.com/mod/yori3os-trash",
+        "sources": "https://github.com/yori3o/Yori3os-Trash-n-Brainrot",
+        "issues": "https://github.com/yori3o/Yori3os-Trash-n-Brainrot/issues"
 	},
 	"license": "MIT Licence",
 	"icon": "logo.png",

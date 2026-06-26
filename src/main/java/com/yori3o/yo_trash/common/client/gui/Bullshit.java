@@ -16,6 +16,8 @@ public class Bullshit {
 
     public static List<Bullshit> allBullshits = new ArrayList<>();
 
+    public static List<Bullshit> activeBullshits = new ArrayList<>();
+
 
     public final SoundEvent SOUND_EVENT;
 
@@ -65,13 +67,15 @@ public class Bullshit {
         WIDTH = (int)(REAL_WIDTH * (RANDOM.nextDouble() + 0.36));
         HEIGHT = (int)(REAL_HEIGHT * (RANDOM.nextDouble() + 0.36));
 
+        if (!enabled) activeBullshits.add(this);
+
         enabled = true;
         ticksToLive = 4800;
     }
 
     public void remove() {
         enabled = false;
-        allBullshits.remove(this);
+        activeBullshits.remove(this);
     }
 
     public void move() {

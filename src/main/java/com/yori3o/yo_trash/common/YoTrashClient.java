@@ -132,7 +132,7 @@ public class YoTrashClient {
                 /*for (Bullshit bullshit : Bullshit.allBullshits) {
                     bullshit.enabled = false;
                 }*/
-               Bullshit.allBullshits.getLast().remove();
+               if (!Bullshit.activeBullshits.isEmpty()) Bullshit.activeBullshits.getLast().remove();
             }
 
             removeKeyWasDown = down;
