@@ -1,0 +1,29 @@
+{
+    "type": "minecraft:jigsaw",
+    "biomes": "#yo_trash:has_structure/svalka",
+    "start_pool": "yo_trash:svalka/main",
+    "size": 3,
+    "max_distance_from_center": 80,
+    "project_start_to_heightmap": "WORLD_SURFACE_WG",
+	"start_height": {
+        "absolute": 0
+	},
+    "spawn_overrides": {
+        "creature": {
+            "spawns": [],
+            "bounding_box": "piece"
+        },
+        "monster": {
+            "spawns": [{
+          "type": "minecraft:zombie",
+          "weight": 1,
+          "minCount": 1,
+          "maxCount": 1
+        }],
+            "bounding_box": "full"
+        }
+    },
+    "terrain_adaptation": "beard_thin",
+    "step": "surface_structures",
+    "use_expansion_hack": false
+}

@@ -1,0 +1,8 @@
+{
+  "comparator_output": 7,
+  "description": {
+    "translate": "jukebox_song.yo_trash.boss_battle"
+  },
+  "length_in_seconds": 129.2,
+  "sound_event": "yo_trash:music_disc.boss_battle"
+}

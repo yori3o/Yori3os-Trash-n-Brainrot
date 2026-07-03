@@ -1,0 +1,8 @@
+{
+  "comparator_output": 2,
+  "description": {
+    "translate": "jukebox_song.yo_trash.comin_out"
+  },
+  "length_in_seconds": 147.0,
+  "sound_event": "yo_trash:music_disc.comin_out"
+}
