@@ -42,7 +42,9 @@ stonecutter parameters {
             replace("this.owner, true);", "this.owner, true, this.getDeltaMovement());")
         }
         string(current.parsed >= "26.4") {
-            replace("EntityRenderersEvent.RegisterRenderers event", "net.neoforged.neoforge.registries.RegisterEvent event")
+            replace("EntityRenderersEvent.RegisterRenderers event) {",
+                "net.neoforged.neoforge.registries.RegisterEvent event) {\n" +
+                    "        if (!event.getRegistryKey().equals(net.minecraft.client.core.registries.ClientRegistries.ENTITY_RENDERER)) return;")
             replace("event.registerEntityRenderer(EntityRegistry.BOSS_ENTITY.get(), BossRenderer::new);", "event.register(net.minecraft.client.core.registries.ClientRegistries.ENTITY_RENDERER, net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(EntityRegistry.BOSS_ENTITY.get()), () -> (net.minecraft.client.renderer.entity.EntityRendererProvider<com.yori3o.yo_trash.common.entity.BossEntity>) BossRenderer::new);")
             replace("event.registerEntityRenderer(EntityRegistry.BOSS_PROJECTILE.get(), BossProjectileRenderer::new);", "event.register(net.minecraft.client.core.registries.ClientRegistries.ENTITY_RENDERER, net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(EntityRegistry.BOSS_PROJECTILE.get()), () -> (net.minecraft.client.renderer.entity.EntityRendererProvider<com.yori3o.yo_trash.common.entity.BossProjectile>) BossProjectileRenderer::new);")
         }
