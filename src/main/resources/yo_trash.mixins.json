@@ -5,6 +5,8 @@
   "compatibilityLevel": "${java}",
   "mixins": [],
   "client": [
+    "TelemetryLifecycleMixin",
+    "TelemetryOptionsMixin",
     "ClientPacketListenerMixin",
     "MultiPlayerGameModeMixin",
     "MouseHandlerMixin",
