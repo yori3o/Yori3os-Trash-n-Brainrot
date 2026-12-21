@@ -17,7 +17,7 @@ import com.yori3o.yo_trash.common.YoTrashClient;
 @Mixin(MusicManager.class)
 public class MusicManagerMixin {
 
-    
+
     @Inject(method = "startPlaying", at = @At("HEAD"), cancellable = true)
     private void preventMusicPlaing(final Music music, CallbackInfo ci) {
         if (YoTrashClient.bossNear || YoTrashClient.afterBossMusic) {

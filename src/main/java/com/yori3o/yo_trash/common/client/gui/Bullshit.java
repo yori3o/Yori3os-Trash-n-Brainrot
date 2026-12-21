@@ -25,15 +25,15 @@ public class Bullshit {
 
     public final int REAL_WIDTH;
     public final int REAL_HEIGHT;
-    
+
     public int WIDTH;
     public int HEIGHT;
-    
+
     public boolean enabled;
 
     public int x;
     public int y;
-    
+
     public int ticksToLive;
 
     private static final Random RANDOM = new Random();
@@ -110,5 +110,5 @@ public class Bullshit {
             moveUp = false;
         }
     }
-    
+
 }

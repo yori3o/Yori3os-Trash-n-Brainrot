@@ -1,3 +1,4 @@
+//? if fabric {
 package com.yori3o.yo_trash.impl;
 
 
@@ -34,3 +35,4 @@ public class PlatformModFileResolver {
         return streams;
     }
 }
+//? }

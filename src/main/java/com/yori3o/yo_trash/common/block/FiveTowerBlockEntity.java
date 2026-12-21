@@ -19,7 +19,7 @@ public class FiveTowerBlockEntity extends BlockEntity {
 
 
     public FiveTowerBlockEntity(BlockPos pos, BlockState state) {
-        super(BlockRegistry.FIVE_TOWER_ENTITY, pos, state); 
+        super(BlockRegistry.FIVE_TOWER_ENTITY, pos, state);
     }
 
     // 💡 Статический метод, который вызывается тикером каждые 60 тиков (на сервере)
@@ -40,9 +40,9 @@ public class FiveTowerBlockEntity extends BlockEntity {
 
 
         level.addParticle(
-            ParticleTypes.WITCH, 
-            x, y, z, 
-            0.0D, 0.02D, 0.0D 
+            ParticleTypes.WITCH,
+            x, y, z,
+            0.0D, 0.02D, 0.0D
         );
 
         if (level.getGameTime() % 140 != 0) {

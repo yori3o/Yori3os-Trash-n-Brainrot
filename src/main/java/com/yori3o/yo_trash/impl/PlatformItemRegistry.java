@@ -16,7 +16,6 @@ public class PlatformItemRegistry {
         T item = supplier.get();
         Registry.register(BuiltInRegistries.ITEM, id, item);
         return () -> item;
-    } 
-     
-}
+    }
 
+}

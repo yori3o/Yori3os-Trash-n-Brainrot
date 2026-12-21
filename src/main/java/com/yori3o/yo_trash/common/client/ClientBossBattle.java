@@ -11,10 +11,10 @@ import net.minecraft.core.particles.ParticleTypes;
 public class ClientBossBattle {
 
 
-    
+
     public static boolean battle = false;
     public static boolean beforeBattle = false;
-	
+
     public static BlockPos blockPosOfAltar;
     public static ClientLevel level;
 
@@ -42,7 +42,7 @@ public class ClientBossBattle {
             return;
 
         }
-        
+
     }
 
     public static void tickSummonAnimation() {

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {
+        "item": "minecraft:ender_eye"
+    },
+    "B": {
+        "item": "minecraft:poisonous_potato"
+    },
+    "C": {
+        "item": "minecraft:rotten_flesh"
+    }
+  },
+  "pattern": [
+    " B ",
+    "CAC",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_trash:eye_of_stink"
+  }
+}

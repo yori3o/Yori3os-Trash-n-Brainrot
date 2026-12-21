@@ -3,7 +3,7 @@ package com.yori3o.yo_trash.common.config;
 
 import net.minecraft.resources.Identifier;
 
-import net.fabricmc.loader.api.FabricLoader;
+import com.yori3o.yo_trash.impl.PlatformUtil;
 import dev.isxander.yacl3.config.v2.api.ConfigClassHandler;
 import dev.isxander.yacl3.config.v2.api.SerialEntry;
 import dev.isxander.yacl3.config.v2.api.autogen.AutoGen;
@@ -18,11 +18,11 @@ public class ClientConfig {
     public static ConfigClassHandler<ClientConfig> HANDLER = ConfigClassHandler.createBuilder(ClientConfig.class)
             .id(Identifier.fromNamespaceAndPath(com.yori3o.yo_trash.common.YoTrash.MOD_ID, "client_config"))
             .serializer(config -> GsonConfigSerializerBuilder.create(config)
-                    .setPath(FabricLoader.getInstance().getConfigDir().resolve("yo_trash-client.json5"))
+                    .setPath(PlatformUtil.getConfigDir().resolve("yo_trash-client.json5"))
                     .setJson5(true)
                     .build())
             .build();
-    
+
     @AutoGen(group = "gui", category = "client")
     @Boolean
     @SerialEntry

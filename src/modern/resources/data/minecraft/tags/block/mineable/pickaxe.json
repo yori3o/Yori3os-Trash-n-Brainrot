@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "yo_trash:stinking_trash_can",
+    "yo_trash:very_stinking_trash_can",
+    "yo_trash:five_tower",
+    "yo_trash:dungeon_block",
+    "yo_trash:altar"
+  ]
+}

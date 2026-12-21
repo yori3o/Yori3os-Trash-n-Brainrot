@@ -31,14 +31,18 @@ import net.minecraft.world.level.Level;
 
 public class FiveTowerBlock extends HorizontalDirectionalBlock implements EntityBlock {
 
+    //? if <26.3 {
     public static final MapCodec<FiveTowerBlock> CODEC = simpleCodec(FiveTowerBlock::new);
+    //? }
     public static final Map<Direction.Axis, VoxelShape> SHAPES;
     public static final EnumProperty<Direction> FACING = HorizontalDirectionalBlock.FACING;
 
+    //? if <26.3 {
     @Override
     public MapCodec<FiveTowerBlock> codec() {
         return CODEC;
     }
+    //? }
     public FiveTowerBlock(BlockBehaviour.Properties properties) {
         super(properties);
     }
@@ -52,10 +56,10 @@ public class FiveTowerBlock extends HorizontalDirectionalBlock implements Entity
     ) {
         return SHAPES.get(state.getValue(FACING).getAxis());
     }
-    
+
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(FACING); 
+        builder.add(FACING);
     }
 
     @Override
@@ -89,16 +93,16 @@ public class FiveTowerBlock extends HorizontalDirectionalBlock implements Entity
         if (level.isClientSide()) {
             return createTickerHelper(type, BlockRegistry.FIVE_TOWER_ENTITY, FiveTowerBlockEntity::clientTick);
         }
-        
+
         // Убеждаемся, что Block Entity Type совпадает, и передаем ссылку на наш serverTick
         return createTickerHelper(type, BlockRegistry.FIVE_TOWER_ENTITY, FiveTowerBlockEntity::serverTick);
     }
-    
+
     // Вспомогательный метод (как в классе Block), помогает указать правильный тикер
     @SuppressWarnings("unchecked")
     protected static <E extends BlockEntity, A extends BlockEntity> BlockEntityTicker<A> createTickerHelper(
-            BlockEntityType<A> blockEntityType, 
-            BlockEntityType<E> expectedType, 
+            BlockEntityType<A> blockEntityType,
+            BlockEntityType<E> expectedType,
             BlockEntityTicker<? super E> ticker) {
         return expectedType == blockEntityType ? (BlockEntityTicker<A>)ticker : null;
     }

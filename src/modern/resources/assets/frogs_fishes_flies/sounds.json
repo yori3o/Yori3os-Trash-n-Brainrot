@@ -1,0 +1,17 @@
+{
+  "fish": {
+    "sounds": [
+      { "name": "frogs_fishes_flies:fish" }
+    ]
+  },
+  "frog": {
+    "sounds": [
+      { "name": "frogs_fishes_flies:frog" }
+    ]
+  },
+  "fly": {
+    "sounds": [
+      { "name": "frogs_fishes_flies:fly" }
+    ]
+  }
+}

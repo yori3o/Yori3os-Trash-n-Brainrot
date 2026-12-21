@@ -18,6 +18,5 @@ public class PlatformEntityRegistry {
         Registry.register(BuiltInRegistries.ENTITY_TYPE, id, entityType);
         return () -> entityType;
     }
-     
-}
 
+}

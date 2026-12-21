@@ -21,19 +21,23 @@ import net.minecraft.world.level.Level;
 
 public class StinkyTrashCanBlock extends HorizontalDirectionalBlock implements EntityBlock {
 
+    //? if <26.3 {
     public static final MapCodec<StinkyTrashCanBlock> CODEC = simpleCodec(StinkyTrashCanBlock::new);
+    //? }
 
+    //? if <26.3 {
     @Override
     public MapCodec<StinkyTrashCanBlock> codec() {
         return CODEC;
     }
+    //? }
     public StinkyTrashCanBlock(BlockBehaviour.Properties properties) {
         super(properties);
     }
-    
+
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(FACING); 
+        builder.add(FACING);
     }
 
     @Override
@@ -57,16 +61,16 @@ public class StinkyTrashCanBlock extends HorizontalDirectionalBlock implements E
         if (level.isClientSide()) {
             return createTickerHelper(type, BlockRegistry.STINKY_TRASH_CAN_ENTITY, StinkyTrashCanBlockEntity::clientTick);
         }
-        
+
         // Убеждаемся, что Block Entity Type совпадает, и передаем ссылку на наш serverTick
         return createTickerHelper(type, BlockRegistry.STINKY_TRASH_CAN_ENTITY, StinkyTrashCanBlockEntity::serverTick);
     }
-    
+
     // Вспомогательный метод (как в классе Block), помогает указать правильный тикер
     @SuppressWarnings("unchecked")
     protected static <E extends BlockEntity, A extends BlockEntity> BlockEntityTicker<A> createTickerHelper(
-            BlockEntityType<A> blockEntityType, 
-            BlockEntityType<E> expectedType, 
+            BlockEntityType<A> blockEntityType,
+            BlockEntityType<E> expectedType,
             BlockEntityTicker<? super E> ticker) {
         return expectedType == blockEntityType ? (BlockEntityTicker<A>)ticker : null;
     }

@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/yori3o/Yori3os-Trash-n-Brainrot/issues"
+
+[[mods]]
+modId = "${id}"
+displayName = "${name}"
+version = "${version}"
+authors = "Yori3o"
+description = "Trash cans, strange towers and bosses."
+logoFile = "logo.png"
+
+[[mixins]]
+config = "yo_trash.mixins.json"
+
+[[dependencies.${id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${id}]]
+modId="yet_another_config_lib_v3"
+type="required"
+versionRange="[3,)"
+ordering="AFTER"
+side="BOTH"

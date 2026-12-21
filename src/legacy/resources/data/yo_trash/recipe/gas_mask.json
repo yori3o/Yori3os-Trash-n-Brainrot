@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {
+        "item": "minecraft:leather_helmet"
+    },
+    "B": {
+        "item": "minecraft:glass_pane"
+    },
+    "C": {
+        "item": "minecraft:iron_ingot"
+    },
+    "D": {
+        "item": "minecraft:sponge"
+    }
+  },
+  "pattern": [
+    " A ",
+    "BCB",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "yo_trash:gas_mask"
+  }
+}

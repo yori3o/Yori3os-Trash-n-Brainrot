@@ -1,6 +1,6 @@
 package com.yori3o.yo_trash.common.server;
 
- 
+
 import com.yori3o.yo_trash.common.entity.BossEntity;
 import com.yori3o.yo_trash.common.server.spells.fire.FireBurstManager;
 import com.yori3o.yo_trash.common.server.spells.fire.FireSpell;
@@ -39,7 +39,7 @@ public class SpellHandler {
             // --- draw particles logic ---
             FireBurstManager.add(boss);
         // --------------------------------------------------------------------------------------------------------------------
-        } else if (type.equals(NATURE_SPELL_ID)) { 
+        } else if (type.equals(NATURE_SPELL_ID)) {
 
             // --- sound ---
             boss.level().playSound(null,

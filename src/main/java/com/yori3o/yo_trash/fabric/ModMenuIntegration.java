@@ -1,3 +1,4 @@
+//? if fabric {
 package com.yori3o.yo_trash.fabric;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
@@ -14,3 +15,5 @@ public class ModMenuIntegration implements ModMenuApi {
         return parent -> com.yori3o.yo_trash.common.config.ConfigScreenFactory.create(parent);
     }
 }
+
+//? }
