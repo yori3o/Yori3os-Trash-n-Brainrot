@@ -1,7 +1,7 @@
 package com.yori3o.yo_trash.common.config;
 
 
-//import com.yori3o.yo_trash.common.event.Events;
+import com.yori3o.yo_trash.telemetry.TelemetryOptions;
 
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
@@ -21,18 +21,13 @@ public final class ConfigScreenFactory {
                 ClientConfig.HANDLER.generateGui().categories()
         );
 
-        /*categories.add(
-                ClientConfig.HANDLER.generateGui().categories().getFirst()
-        );*/
+        categories.set(0, TelemetryOptions.append(categories.getFirst()));
 
         return YetAnotherConfigLib.createBuilder()
                 .title(Component.literal("Yori3o's Trash 'n Brainrot"))
                 .categories(categories)
-                .save(() -> {
-                    ClientConfig.HANDLER.save();
-                })
+                .save(() -> ClientConfig.HANDLER.save())
                 .build()
                 .generateScreen(parent);
-            }
-
+    }
 }
